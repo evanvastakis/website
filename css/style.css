@@ -157,37 +157,6 @@ body {
   border-style: inset;
 }
 
-/* ---------- badges & counter ---------- */
-.badge {
-  display: block;
-  width: 88px;
-  min-height: 31px;
-  margin: 0 0 6px;
-  padding: 4px 3px;
-  text-align: center;
-  font-size: 10px;
-  line-height: 1.15;
-  font-weight: bold;
-  text-transform: uppercase;
-  color: #fff;
-  background: var(--magenta-600);
-  border: 2px outset var(--magenta-600);
-}
-.badge.teal  { background: var(--teal-600); border-color: var(--teal-400); }
-.badge.amber { background: var(--amber-500); color: var(--navy-900); border-color: #f1c670; }
-
-.counter {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  text-align: center;
-  background: var(--navy-900);
-  color: var(--amber-500);
-  border: 2px inset var(--navy-500);
-  padding: 4px;
-  margin-bottom: 6px;
-}
-.counter strong { letter-spacing: 3px; color: #fff; }
-
 /* ---------- main content ---------- */
 #content {
   padding: 18px 24px 24px;
@@ -330,7 +299,6 @@ dl.skills dd:last-child { border-bottom: 0; }
   #sidebar { border-right: 0; border-bottom: 2px groove var(--amber-700); }
   #sidebar ul.nav-list { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
   #sidebar ul.nav-list li { margin: 0; flex: 1 1 40%; }
-  #sidebar .extras { display: flex; gap: 6px; flex-wrap: wrap; align-items: flex-start; }
   #banner h1 { font-size: 28px; }
   #content { padding: 14px 14px 20px; }
   dl.skills dt { float: none; width: auto; }
