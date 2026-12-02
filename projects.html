@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Technical projects by Evan Vastakis: wRIST sign-language robot, AI Carbon Habit Tracker, Accessibility Chrome Extension, and The Legend of Hobomock.">
+  <title>Evan Vastakis - Projects</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to main content</a>
+<div id="page">
+
+  <header id="banner">
+    <h1><a href="index.html">Evan Vastakis</a></h1>
+    <p class="tagline">Cybersecurity &bull; Computer Science &bull; Robotics &amp; AI</p>
+  </header>
+
+  <div id="layout">
+    <aside id="sidebar">
+      <nav aria-label="Main navigation">
+        <h2>Navigation</h2>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="extras">
+        <span class="badge teal">Best viewed in any browser</span>
+        <span class="badge">100% HTML &amp; CSS</span>
+      </div>
+    </aside>
+
+    <main id="content">
+      <h2>Technical Projects</h2>
+
+      <div class="box featured">
+        <h3 class="box-title">wRIST: Robotic Intermediate Sign Translator</h3>
+        <div class="box-body">
+          <p class="meta"><span><strong>Capstone / Conference Paper</strong></span><span>Python, AI, Robotics</span></p>
+          <ul class="bullets">
+            <li>Co-authored and presented an accepted research paper at the <strong>IEEE AIIoT 2026 Conference</strong>.</li>
+            <li>Designed a full speech-to-sign-language pipeline: Whisper/Google STT, then T5 ASL gloss translation, then a MongoDB motion library, then a servo-driven humanoid robot.</li>
+            <li>Built a 5-stage multithreaded architecture on Raspberry Pi with dual-ACK ESP32 synchronization for real-time signing.</li>
+            <li>Developed a 450+ sign motion database in JSON, a forward kinematics simulation tool, and a facial emotion display for ASL non-manual markers.</li>
+            <li>Evaluated translation quality using SacreBLEU (Corpus BLEU: 45.59) and human ASL user testing.</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>Whisper</li><li>T5</li><li>MongoDB</li><li>Raspberry Pi</li><li>ESP32</li></ul>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3 class="box-title">AI Carbon Habit Tracker</h3>
+        <div class="box-body">
+          <p class="meta"><span><strong>Hackathon Project</strong></span><span>Python, AI Integration</span></p>
+          <ul class="bullets">
+            <li>Developed a mobile-responsive application that tracks daily carbon emissions based on user input.</li>
+            <li>Integrated AI models to analyze user habits and provide personalized suggestions for reducing emissions.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3 class="box-title">Accessibility Chrome Extension</h3>
+        <div class="box-body">
+          <p class="meta"><span><strong>Hackathon Project</strong></span><span>JavaScript, CSS</span></p>
+          <ul class="bullets">
+            <li>Engineered a browser extension designed to enhance web readability for visually impaired users.</li>
+            <li>Implemented custom UI overlays to adjust contrast, font scaling, and element spacing in real time.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3 class="box-title">The Legend of Hobomock</h3>
+        <div class="box-body">
+          <p class="meta"><span><strong>Game Development</strong></span><span>Java, Git</span></p>
+          <ul class="bullets">
+            <li>Designed and programmed a narrative-driven game using Object-Oriented Programming (OOP).</li>
+            <li>Managed version control via Git, ensuring code integrity.</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer id="footer">
+    <p>&copy; 2026 Evan Vastakis. Last updated: December 2026.</p>
+    <p>Hand-coded in plain HTML and CSS. No scripts, no trackers, no cookies. <a href="contact.html">Get in touch</a>.</p>
+  </footer>
+
+</div>
+</body>
+</html>
