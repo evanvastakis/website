@@ -16,8 +16,10 @@
 
   <header id="banner">
     <h1><a href="index.html">Evan Vastakis</a></h1>
-    <p class="tagline">Cybersecurity &bull; Computer Science &bull; Robotics &amp; AI</p>
+    <p class="tagline">Cybersecurity &bull; Computer Science &bull; Economics</p>
   </header>
+
+  <div class="ticker" aria-hidden="true"><span> <span></div>
 
   <div id="layout">
     <aside id="sidebar">
@@ -29,6 +31,7 @@
           <li><a href="experience.html">Experience</a></li>
           <li><a href="projects.html" aria-current="page">Projects</a></li>
           <li><a href="skills.html">Skills</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
@@ -41,14 +44,14 @@
         <h3 class="box-title">wRIST: Robotic Intermediate Sign Translator</h3>
         <div class="box-body">
           <p class="meta"><span><strong>Capstone / Conference Paper</strong></span><span>Python, AI, Robotics</span></p>
+          <p class="meta">Team members: Me, Morgan Montz, Sean Acheampong, and Eric May</p>
           <ul class="bullets">
             <li>Co-authored and presented an accepted research paper at the <strong>IEEE AIIoT 2026 Conference</strong>.</li>
-            <li>Designed a full speech-to-sign-language pipeline: Whisper/Google STT, then T5 ASL gloss translation, then a MongoDB motion library, then a servo-driven humanoid robot.</li>
-            <li>Built a 5-stage multithreaded architecture on Raspberry Pi with dual-ACK ESP32 synchronization for real-time signing.</li>
-            <li>Developed a 450+ sign motion database in JSON, a forward kinematics simulation tool, and a facial emotion display for ASL non-manual markers.</li>
+            <li>We designed a full speech-to-sign-language pipeline: Whisper/Google STT, then T5 ASL gloss translation, then a MongoDB motion library, then a servo-driven humanoid robot.</li>
+            <li>We built a 5-stage multithreaded architecture on Raspberry Pi with dual-ACK ESP32 synchronization for real-time signing.</li>
+            <li>We developed a 450+ sign motion database in JSON, a forward kinematics simulation tool, and a facial emotion display for ASL non-manual markers.</li>
             <li>Evaluated translation quality using SacreBLEU (Corpus BLEU: 45.59) and human ASL user testing.</li>
           </ul>
-          <ul class="tags"><li>Python</li><li>Whisper</li><li>T5</li><li>MongoDB</li><li>Raspberry Pi</li><li>ESP32</li></ul>
         </div>
       </div>
 
@@ -89,7 +92,6 @@
 
   <footer id="footer">
     <p>&copy; 2026 Evan Vastakis. Last updated: December 2026.</p>
-    <p>Hand-coded in plain HTML and CSS. No scripts, no trackers, no cookies. <a href="contact.html">Get in touch</a>.</p>
   </footer>
 
 </div>

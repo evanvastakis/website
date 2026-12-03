@@ -280,6 +280,27 @@ dl.skills dd:last-child { border-bottom: 0; }
     45deg, var(--cream-50), var(--cream-50) 10px, var(--cream-100) 10px, var(--cream-100) 20px);
 }
 
+.profile-image {
+  display: block;
+  max-width: 200px;
+  height: auto;
+  margin: 0 0 16px;
+  background: #fff;
+  border: 3px groove var(--amber-700);
+  padding: 4px;
+}
+
+.profile-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-start;
+  margin: 0 0 16px;
+}
+.profile-images .profile-image {
+  margin: 0;
+}
+
 /* ---------- footer ---------- */
 #footer {
   background: var(--navy-700);
