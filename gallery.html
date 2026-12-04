@@ -40,15 +40,40 @@
       <p>Pictures of projects, places I have been, and everything else.</p>
 
       <h3>Projects</h3>
-      <div class="profile-images">
-      </div>
+      <p>Photos coming soon.</p>
 
       <h3>Places</h3>
-      <div class="profile-images">
-      </div>
+      <p>Photos coming soon.</p>
 
       <h3>Other pictures</h3>
-      <div class="profile-images">
+      <!--
+        To add a photo: copy one <li> below, give it a new unique id, and update the
+        prev/next arrow links so the last photo links back to the first (and vice versa).
+      -->
+      <div class="carousel">
+        <ul class="carousel-track" tabindex="0" aria-label="Other pictures">
+          <li class="carousel-slide" id="other-1">
+            <figure>
+              <img src="Pictures/IMG_6474.JPEG" alt="Evan in a suit and tie standing in a garden" width="213" height="320">
+            </figure>
+            <a class="carousel-arrow prev" href="#other-3" aria-label="Previous photo">&#9664;</a>
+            <a class="carousel-arrow next" href="#other-2" aria-label="Next photo">&#9654;</a>
+          </li>
+          <li class="carousel-slide" id="other-2">
+            <figure>
+              <img src="Pictures/IMG_7678.jpeg" alt="Evan at work" width="3024" height="4032">
+            </figure>
+            <a class="carousel-arrow prev" href="#other-1" aria-label="Previous photo">&#9664;</a>
+            <a class="carousel-arrow next" href="#other-3" aria-label="Next photo">&#9654;</a>
+          </li>
+          <li class="carousel-slide" id="other-3">
+            <figure>
+              <img src="Pictures/IMG_0969.JPG" alt="Evan at graduation" width="1512" height="2016">
+            </figure>
+            <a class="carousel-arrow prev" href="#other-2" aria-label="Previous photo">&#9664;</a>
+            <a class="carousel-arrow next" href="#other-1" aria-label="Next photo">&#9654;</a>
+          </li>
+        </ul>
       </div>
     </main>
   </div>
