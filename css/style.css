@@ -301,6 +301,66 @@ dl.skills dd:last-child { border-bottom: 0; }
   margin: 0;
 }
 
+/* ---------- gallery carousel (no JavaScript) ---------- */
+.carousel {
+  margin: 0 0 22px;
+  background: var(--navy-900);
+  border: 3px groove var(--amber-700);
+}
+.carousel-track {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-color: var(--amber-500) var(--navy-700);
+}
+.carousel-slide {
+  position: relative;
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+.carousel-slide figure { margin: 0; }
+.carousel-slide img {
+  display: block;
+  width: 100%;
+  height: 360px;
+  object-fit: contain;
+}
+.carousel-slide figcaption {
+  padding: 5px 10px;
+  text-align: center;
+  font-size: 12px;
+  background: var(--navy-700);
+  color: var(--cream-100);
+  border-top: 2px solid var(--amber-500);
+}
+#content a.carousel-arrow,
+#content a.carousel-arrow:visited {
+  position: absolute;
+  top: 180px;
+  transform: translateY(-50%);
+  width: 38px;
+  height: 46px;
+  line-height: 42px;
+  text-align: center;
+  font-size: 18px;
+  text-decoration: none;
+  color: var(--navy-700);
+  background: var(--cream-50);
+  border: 2px outset var(--cream-300);
+}
+#content a.carousel-arrow.prev { left: 8px; }
+#content a.carousel-arrow.next { right: 8px; }
+#content a.carousel-arrow:hover,
+#content a.carousel-arrow:focus {
+  color: #fff;
+  background: var(--teal-600);
+  border-style: inset;
+}
+
 /* ---------- footer ---------- */
 #footer {
   background: var(--navy-700);
@@ -324,19 +384,22 @@ dl.skills dd:last-child { border-bottom: 0; }
   #content { padding: 14px 14px 20px; }
   dl.skills dt { float: none; width: auto; }
   dl.skills dd { margin-left: 0; }
+  .carousel-slide img { height: 280px; }
+  #content a.carousel-arrow, #content a.carousel-arrow:visited { top: 140px; }
 }
 
 /* ---------- accessibility: reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   .ticker span { animation: none; padding-left: 0; }
   .ticker { white-space: normal; }
+  .carousel-track { scroll-behavior: auto; }
 }
 
 /* ---------- print ---------- */
 @media print {
   body { background: #fff; padding: 0; }
   #page { border: 0; box-shadow: none; max-width: none; }
-  #sidebar, .ticker, .skip-link { display: none; }
+  #sidebar, .ticker, .skip-link, .carousel-arrow { display: none; }
   #layout { display: block; }
   #banner { background: #fff; color: #000; border-bottom: 2px solid #000; }
   #banner h1, #banner .tagline { color: #000; text-shadow: none; }
